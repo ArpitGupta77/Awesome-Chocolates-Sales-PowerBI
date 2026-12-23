@@ -3,6 +3,7 @@
 An interactive **Power BI Desktop** executive dashboard analyzing **6,113 global wholesale shipments** (`Feb 2023 – Feb 2024`) across **6 countries**, **22 products**, and **25 salespersons** to track **\$34.04M in sales**, **\$20.52M in profit (60.3% margin)**, and **Low Box Shipment (LBS) efficiency**.
 
 ## Dashboard Preview
+<img src="assets/dashboard_overview.png" width="100%">
 
 ## Key Business Findings
 
